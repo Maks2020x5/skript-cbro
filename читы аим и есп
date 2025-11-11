@@ -1,75 +1,57 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            getgenv().Evolution = {
-    ["Options"] = {
-        ["Version"] = "3.1.4-Electron", -- // Dont touch this is to make sure your using the correct table
-        ["Stealth Mode"] = {
-            ["Enabled"] = false, -- // Will hide the loader and just load the script 
-            ["Key"] = "", -- // Enter your Evolution Key
-        },
+            ["Enabled"] = false, 
+            
+
         ["Internal"] = {
-            ["Enabled"] = true, -- // Shows internal ui for evolution
-            ["Auto Show"] = true, -- // Will show the ui when you execute
-            ["Bind"] = "V", -- // Default keybind to toggle ui
+            ["Enabled"] = true,
+            ["Auto Show"] = true,
+            ["Bind"] = "V",
         },
-        ["FPS Unlocker"] = { -- // Unlocks your fps (BROKEN ON ELECTRON)
-            ["Enabled"] = true, -- // Will unlock your FPS
-            ["FPS"] = 999, -- // Maximum FPS
-        },
-        ["Intro"] = true, -- // Will show a short intro
-        ["Stats"] = true, -- // Shows debug stats (BROKEN ON ELECTRON)
-        ["Auto Join Discord"] = true, -- // Will Join Discord
-        ["Allow Notifications"] = true, -- // Toggles all notifications
-        ["Notifcation Type"] = "xaxa", -- // Akali, Roblox, xaxa
-        ["Notifcation Duration"] = 3, -- // How long notifcations will show
-    },
+        ["FPS Unlocker"] = { 
+            ["Enabled"] = true, 
+            ["FPS"] = 999, 
+
     ["Silent Aim"] = {
-        ["Enabled"] = true, -- // Mouse Redirection
-        ["Mode"] = "FOV", -- // Select mode to select target (FOV, Target )
-        ["Target Mode Bind"] = "Q", -- // Keybind for Target mode
-        ["Notify"] = true, -- // Sends notifcation when targeting someone
-        ["Prediction"] = 0.133, -- // Prediction Value
-        ["Hit Chance"] = 100, -- // Hit chance (1-100)
-        ["Target Part"] = "Head", -- // Any Hitbox (Head, UpperTorso, HumanoidRootPart, LowerTorso)
-        ["Target Part Offset"] = 0, -- // Offset if you have the target part to head and you set offset to -1.6 you will hit the torso
-        ["Nearest Part To Cursor"] = false, -- // Sets target part to the nearest body part to your cursor
-        ["Closest Point"] = false, -- // Gets the closest point on the target part (not working rn)
-        ["Dot"] = true, -- // Visual (BROKEN ON ELECTRON)
-        ["Line"] = false, -- // Visual (BROKEN ON ELECTRON)
+        ["Enabled"] = true, 
+        ["Mode"] = "FOV", 
+        ["Target Mode Bind"] = "Z", 
+        ["Notify"] = true,
+        ["Prediction"] = 0.133,  
+        ["Hit Chance"] = 100,
+        ["Target Part"] = "Head",
+        ["Target Part Offset"] = 0,
+        ["Nearest Part To Cursor"] = false,
+        ["Closest Point"] = false,
+        ["Dot"] = true,
+        ["Line"] = false, 
         ["Shake"] = {
-            ["Enabled"] = false, -- // Will Randomly Offset hit point
-            ["X"] = 5, -- // Max X Position
-            ["Y"] = 5, -- // Max Y Position
-            ["Z"] = 5, -- // Max Z Position
+            ["Enabled"] = false,  
+            ["X"] = 5,  
+            ["Y"] = 5, 
+            ["Z"] = 5,
         },
     },
     ["Cam Lock"] = {
-        ["Enabled"] = false, -- // Adjust your camera position
-        ["Mode"] = "Target_toggle", -- // Select mode to select target (FOV, Target_toggle, Target_hold)
-        ["Target Mode Bind"] = "C", -- // Keybind for Target modes
-        ["Easing Style"] = "Exponential", -- // https://create.roblox.com/docs/reference/engine/enums/EasingStyle
-        ["Notify"] = true, -- // Sends notifcation when targeting someone
-        ["Prediction"] = 0.133, -- // Prediction Value
-        ["Target Part"] = "Head", -- // Any Hitbox (Head, UpperTorso, HumanoidRootPart, LowerTorso)
-        ["Target Part Offset"] = 0, -- // Offset if you have the target part to head and you set offset to -1.6 you will hit the torso
-        ["Nearest Part To Cursor"] = false,  -- // Sets target part to the nearest body part to your cursor
-        ["Closest Point"] = false, -- // Gets the closest point on the target part
-        ["Dot"] = true, -- // Visual (BROKEN ON ELECTRON)
-        ["Line"] = false, -- // Visual (BROKEN ON ELECTRON)
+        ["Enabled"] = false, 
+        ["Mode"] = "Target_toggle", 
+        ["Target Mode Bind"] = "C",  
+        ["Easing Style"] = "Exponential", 
+        ["Notify"] = true, 
+        ["Prediction"] = 0.133, 
+        ["Target Part"] = "Head", 
+        ["Target Part Offset"] = 0, 
+        ["Nearest Part To Cursor"] = false,
+        ["Dot"] = true,  
+        ["Line"] = false,  
         ["Smoothness"] = {
-            ["Enabled"] = true, -- // Prevents snapping when targeting
-            ["Value"] = 0.058, -- // Smoothness Value
-        },
-        ["Shake"] = {
-            ["Enabled"] = false, -- // Will Shake your camera randomly when targeting
-            ["X"] = 5, -- // Max X Position
-            ["Y"] = 5, -- // Max Y Position
-            ["Z"] = 5, -- // Max Z Position
-        },
-    },
+            ["Enabled"] = true,
+            ["Value"] = 0.058, 
+    
     ["Global"] = {
         ["Auto Prediction"] = {
-            ["Enabled"] = true, -- // Will automatically set your prediction based on your ping
-            ["Version"] = "Default", -- // Default, Old, V2, Custom
-            ["Custom Settings"] = { -- // Custom Values
+            ["Enabled"] = true,
+            ["Version"] = "Default", 
+            ["Custom Settings"] = { 
                 ["Ping20"]  = 0.12746444,
                 ["Ping30"]  = 0.12746444,
                 ["Ping40"]  = 0.12746444,
@@ -91,13 +73,24 @@
                 ["Ping200"] = 0.1746,
             }
         },
-        ["Anti Ground Shots"] = false, -- // Will prevent you from shooting the ground
-        ["Unlock On KO"] = false, -- // Unlocks when target dies
-        ["Unlock Outside FOV"] = false, -- // Will unlock when the target leaves your fov
-        ["Unlock Behind Wall"] = false, -- // Will unlock when the target goes behind a wall
+        ["Anti Ground Shots"] = false,  
+        ["Unlock On KO"] = false,
+        ["Unlock Outside FOV"] = false,
+        ["Unlock Behind Wall"] = false, 
     },
     ["Checks"] = {
-        ["Whitelist"] = { -- // Will only lock onto people whitelisted,
+        ["Whitelist"] = { 
+            ["Enabled"] = false,
+            ["Usernames"] = {
+               
+                    Enter usernames eg: 
+                    "Username1",
+                    "Username2",
+                    "Username3"
+                ]]
+            }
+        },
+        ["Blacklist"] = {
             ["Enabled"] = false,
             ["Usernames"] = {
                 --[[
@@ -108,84 +101,73 @@
                 ]]
             }
         },
-        ["Blacklist"] = { -- // Will not lock onto peopled blacklisted,
+        ["Visible Check"] = true, 
+        ["K.O Check"] = true,  
+        ["Crew Check"] = false,
+        ["Friend Check"] = false,
+        ["Distance"] = { 
             ["Enabled"] = false,
-            ["Usernames"] = {
-                --[[
-                    Enter usernames eg: 
-                    "Username1",
-                    "Username2",
-                    "Username3"
-                ]]
-            }
-        },
-        ["Visible Check"] = true, -- // Will check if target is behind a wall
-        ["K.O Check"] = true, -- // Will check if target is knocked or grabbed
-        ["Crew Check"] = false, -- // Will check if target is in your crew
-        ["Friend Check"] = false, -- // Will check if target is your friend if not will not lock
-        ["Distance"] = { -- // Not lock onto people if they are too far away
-            ["Enabled"] = false,
-            ["Max Distance"] = 200, -- // Studs
+            ["Max Distance"] = 200,  
         }
     },
     ["Resolver"] = {
-        ["Enabled"] = false, -- // Resolve Anti Locks and Desyncs
-        ["Method"] = "Delta", -- // Delta, Move Direction, No Prediction, Recalculate
-        ["Keybind Enabled"] = false, -- // Will toggle resolver when you press key
-        ["Keybind"] = "T", -- // Keybind to toggle resolver
+        ["Enabled"] = false, 
+        ["Method"] = "Delta",  
+        ["Keybind Enabled"] = false,
+        ["Keybind"] = "T", 
     },
-    ["FOV"] = { -- // FOV Circle Settings
+    ["FOV"] = { 
         ["Silent Aim"] = {
-            ["Visible"] = true, -- // Will toggle if you can see the circle (BROKEN ON ELECTRON)
-            ["Filled"] = false, -- // Makes circle filled (really fucking ugly)
-            ["Size"] = 15, -- // Size of the circle
-            ["Thickness"] = 1, -- // Thickness of the circle
-            ["Transparency"] = 1, -- // Transparency of the circle 0.1 - 1
-            ["Color"] = Color3.fromRGB(255,255,255) -- // Circle Color
+            ["Visible"] = true,
+            ["Filled"] = false, 
+            ["Size"] = 15, 
+            ["Thickness"] = 1, 
+            ["Transparency"] = 1,
+            ["Color"] = Color3.fromRGB(255,255,255)
         },
         ["Cam Lock"] = {
-            ["Visible"] = false, -- // Will toggle if you can see the circle (BROKEN ON ELECTRON)
-            ["Filled"] = false, -- // Makes circle filled (really fucking ugly)
-            ["Size"] = 15, -- // Size of the circle
-            ["Thickness"] = 1, -- // Thickness of the circle
-            ["Transparency"] = 1, -- // Transparency of the circle 0.1 - 1
-            ["Color"] = Color3.fromRGB(255,255,255) -- // Circle Color
+            ["Visible"] = false, 
+            ["Filled"] = false,
+            ["Size"] = 15, 
+            ["Thickness"] = 1,
+            ["Transparency"] = 1,
+            ["Color"] = Color3.fromRGB(255,255,255)
         },
     },
     ["Airshot"] = {
-        ["Enabled"] = true, -- // Will adjust your prediction if target is in the air
-        ["Jump Offset"] = -1.6, -- // Jump Offset
+        ["Enabled"] = true, 
+        ["Jump Offset"] = -1.6,
         ["Cam Lock Smoothness"] = {
-            ["Enabled"] = true, -- // Will adjust your camlock smoothness if target is in the air
-            ["New Smoothness"] = 0.58, -- // Smoothness value
+            ["Enabled"] = true,
+            ["New Smoothness"] = 0.58, 
         }
     },
     ["Hit Sound"] = {
-        ["Enabled"] = false, -- // Sound for when you hit a player
-        ["Hit Sound"] = "Minecraft", -- // Minecraft, Bameware, Bubble, Pick, Pop, Rust, Sans, Fart, Big, Vine, Bruh, Skeet, Neverlose, Fatality, Bonk
+        ["Enabled"] = false, 
+        ["Hit Sound"] = "Minecraft",
         ["Volume"] = 1,
     },
     ["Hit Logs"] = {
-        ["Enabled"] = false, -- // Logs when you hit a player
+        ["Enabled"] = false, 
     },
     ["Macro"] = {
-        ["Enabled"] = false, -- // Lua based macro
-        ["Bind"] = "X", -- // Keybind to start macro
-        ["Abuse"] = true, -- // Will use scroll wheel to macro
-        ["Speed"] = 1, --// Macro Speed
+        ["Enabled"] = false,
+        ["Bind"] = "X",
+        ["Abuse"] = true, 
+        ["Speed"] = 1,
     },
     ["Spoofer"] = {
         ["Memory"] = {
-            ["Enabled"] = false, -- // Will spoof your memory usage
+            ["Enabled"] = false, 
             ["Max"] = 900,
             ["Min"] = 700,
         },
     },
     ["Gun Sorting"] = {
-        ["Enabled"] = false, -- // Sorts the guns in your inventory
-        ["Bind"] = "Z", -- // Keybind to sort
-        ["Delete Extra"] = false, -- // Will destroy any tools that are not sorted (broken)
-        ["Slots"] = { -- // You can add up to 9
+        ["Enabled"] = false,
+        ["Bind"] = "Z", 
+        ["Delete Extra"] = false,
+        ["Slots"] = { 
             "[Double-Barrel SG]",
             "[Revolver]",
             "[TacticalShotgun]",
@@ -193,53 +175,43 @@
             "[Katana]",
         }
     },
-    ["Emotes"] = { -- // Da hood and Hood Modded only (if you have the animation ids for other da hood ripoffs dm xz)
-        ["Lay"] = true, ["LayKey"] = Enum.KeyCode.T, -- // Will Play Lay Animation when you press the keybind
-        ["Greet"] = true, ["GreetKey"] = Enum.KeyCode.G, -- // Will Play Greet Animation when you press the keybind
-        ["Speed"] = false, ["SpeedKey"] = Enum.KeyCode.N, -- // Will Play Speed Animation when you press the keybind
-        ["Sturdy"] = false, ["SturdyKey"] = Enum.KeyCode.H, -- // Will Play Sturdy Animation when you press the keybind
-        ["Griddy"] = false, ["GriddyKey"] = Enum.KeyCode.G, -- // Will Play Griddy Animation when you press the keybind
-    },
     ["Fake Spike"] = {
-        ["Enabled"] = false, -- // Will spike your ping to make it look like your lagging
-        ["Bind"] = "K", -- // Keybind to spike
-        ["Duration"] = 1, -- // How long you will be spiked for
+        ["Enabled"] = false,
+        ["Bind"] = "K", 
+        ["Duration"] = 1,
     },
     ["Panic"] = {
-        ["Enabled"] = false, -- // Will disable all features
-        ["Bind"] = "P", -- // Keybind to panic
+        ["Enabled"] = false, 
+        ["Bind"] = "P", 
         ["Things To Disable"] = {
-            ["Options"] = true, -- // Stats, Notifications
-            ["Aiming"] = true, -- // Silent Aim, Cam Lock
-            ["FOV"] = true, -- // Silent Aim FOV, Cam Lock FOV
-            ["Misc"] = true, -- // Macro, Gun Sorting, Fake Spike, Chat Commands
-            ["Emotes"] = true, -- // Emotes
+            ["Options"] = true, 
+            ["Aiming"] = true, 
+            ["FOV"] = true, 
+            ["Misc"] = true, 
+            ["Emotes"] = true, 
         }
     },
-    ["Extra"] = {
-        ["Disable Seats"] = true, -- // Will disable all the seats that break your macro
-        ["Low Graphics"] = false, -- // Will give you low graphics
-        ["Mute Boomboxes"] = false, -- // Will mute everyones boombox (FE)
+    
     },
-    ["ESP"] = { -- // Allows you to see players through the walls
-        ["Enabled"] = false, -- // Main Toggle
-        ["Max Distance"] = 500, -- // Maxiumum distance to show esp (studs)
-        ["Name"] = { -- // Will show username
+    ["ESP"] = {
+        ["Enabled"] = false,
+        ["Max Distance"] = 500,
+        ["Name"] = { 
             ["Enabled"] = true,
             ["Outline"] = false,
             ["Color"] = Color3.fromRGB(255, 255, 255)
         },
-        ["Box"] = { -- // Will show a box around character
+        ["Box"] = { 
             ["Enabled"] = true,
             ["Outline"] = false,
             ["Color"] = Color3.fromRGB(255, 255, 255)
         },
-        ["Health Bar"] = { -- // Will show a health bar next to box
+        ["Health Bar"] = {
             ["Enabled"] = false,
             ["Outline"] = false,
             ["Color"] = Color3.fromRGB(0, 255, 0)
         },
-        ["Distance"] = { -- // Will tell you the distance (in studs)
+        ["Distance"] = {
             ["Enabled"] = false,
             ["Outline"] = false,
             ["Color"] = Color3.fromRGB(255, 255, 255)
@@ -248,28 +220,28 @@
     ["Chat Commands"] = {
         ["Enabled"] = true,
         ["Prefix"] = ".",
-        ["Commands"] = { -- // CANNOT HAVE SPACES!!!
-            ["Prediction"] = "pred", -- // ex; $pred 0.115
-            ["ToggleFOV"] = "draw", -- // ex; $draw true (you can also do "on" or "yes" and to disable you do "off" or "yes" or "false")
-            ["SizeFOV"] = "radius", -- // ex; $radius 100
-            ["GotoLocation"] = "tp", -- // ex; $tp bank (locations in server)
-            ["ToggleResolver"] = "resolver", -- // ex; $resolver true (you can also do "on" or "yes" and to disable you do "off" or "yes" or "false")
-            ["JoinDiscord"] = "discord", -- // ex; $discord
-            ["RejoinServer"] = "rj", -- // ex; $rj
-            ["ToggleSilentAim"] = "silent", -- // ex; $silent true (you can also do "on" or "yes" and to disable you do "off" or "yes" or "false")
-            ["ToggleCamLock"] = "camlock", -- // ex; $camlock true (you can also do "on" or "yes" and to disable you do "off" or "yes" or "false")
-            ["CamLockSmoothness"] = "smoothness", -- // ex; $smoothness 0.086
-            ["CheckForExploiters"] = "check", -- // ex; $check
-            ["ForceReset"] = "reset", -- // ex; $reset
+        ["Commands"] = {
+            ["Prediction"] = "pred",
+            ["ToggleFOV"] = "draw", 
+            ["SizeFOV"] = "radius", 
+            ["GotoLocation"] = "tp",
+            ["ToggleResolver"] = "resolver", 
+            ["JoinDiscord"] = "discord",
+            ["RejoinServer"] = "rj",
+            ["ToggleSilentAim"] = "silent",
+            ["ToggleCamLock"] = "camlock",
+            ["CamLockSmoothness"] = "smoothness",
+            ["CheckForExploiters"] = "check",
+            ["ForceReset"] = "reset",
         }
     }
 }
 
 
--- // Evolution V3
 
 
---[[if Evolution.Options["FPS Unlocker"].Enabled then 
+
+ 
     setfpscap(Evolution.Options["FPS Unlocker"].FPS)
 end]]
 
@@ -311,17 +283,17 @@ local utility = {
     Version = "3.1.4-Electron",
     Ping = 5,
     Bypass = {
-        12927359803, -- Dah Aim Trainer
-        12867571492, -- KatanaHood
-        11867820563, -- Dae Hood
-        12618586930, -- Dat Hood
-        13018411607, -- Dat Hood 2
-        13018411607, -- // Dat Hood Backup
-        9633073067, -- // Del Hood
-        11956541652, --// Dav Hood
-        10100958808, -- // Da Downhill
-        12815368779, -- // Da Hood Aim Trainer
-        13126185789, -- // Da Hood Aim Trainer VC
+        12927359803, 
+        12867571492, 
+        11867820563, 
+        12618586930, 
+        13018411607, 
+        13018411607, 
+        9633073067, 
+        11956541652, 
+        10100958808,
+        12815368779,
+        13126185789, 
     }
 }
 
@@ -388,7 +360,7 @@ local AnimationIds = {
     Speed = "rbxassetid://0",
 }
 
-if game.PlaceId == 2788229376 or game.PlaceId == 7213786345 then -- // Da Hood
+if game.PlaceId == 2788229376 or game.PlaceId == 7213786345 then 
     AnimationIds = {
         Lay = "rbxassetid://3152378852",
         Greet = "rbxassetid://3189777795",
@@ -412,7 +384,7 @@ elseif game.PlaceId == 12867571492 then
         Griddy = "rbxassetid://0",
         Speed = "rbxassetid://0",
     }
-elseif game.PlaceId == 14412601883 then -- // Hood Bank
+elseif game.PlaceId == 14412601883 then 
     AnimationIds = {
         Lay = "rbxassetid://14414332833",
         Greet = "rbxassetid://14413912697",
@@ -1789,13 +1761,13 @@ local function MainEvent()
     end
 end
 
--- // WEEREOROROWOWOWO
 
 
---[[LPH_NO_VIRTUALIZE(function()
+
+
     local oldIndex = nil
     oldIndex = hookmetamethod(game, "__index", function(self, Index, Check)
-        --// FUCK OFF FAGGOTTTSSSS
+       
         local Check = oldIndex(self, Index)
         local OldHit = "hit"
         local Mouseee = mouse
@@ -1853,7 +1825,7 @@ end
                         targetbone.Velocity = v3.new(targetbone.Velocity.X, 0, targetbone.Velocity.Z)
                         targetbone.AssemblyLinearVelocity = v3.new(targetbone.Velocity.X, 0, targetbone.Velocity.Z)
                     end
-                    -- // oi
+                   
 
                     local Prediction = 
                     TargetCF + 
@@ -1922,7 +1894,7 @@ game.Players.LocalPlayer.Character.ChildAdded:Connect(LPH_NO_VIRTUALIZE(function
                         targetbone.Velocity = v3.new(targetbone.Velocity.X, targetbone.Velocity.Y * 0.5, targetbone.Velocity.Z)
                         targetbone.AssemblyLinearVelocity = v3.new(targetbone.Velocity.X, targetbone.Velocity.Y * 0.5, targetbone.Velocity.Z)
                     end
-                    -- // oi
+                    
 
                     local Prediction = 
                     TargetCF + 
@@ -1988,7 +1960,7 @@ game.Players.LocalPlayer.CharacterAdded:Connect(LPH_NO_VIRTUALIZE(function(Chara
                             targetbone.Velocity = v3.new(targetbone.Velocity.X, targetbone.Velocity.Y * 0.5, targetbone.Velocity.Z)
                             targetbone.AssemblyLinearVelocity = v3.new(targetbone.Velocity.X, targetbone.Velocity.Y * 0.5, targetbone.Velocity.Z)
                         end
-                        -- // oi
+                        
     
                         local Prediction = 
                         TargetCF + 
@@ -2003,7 +1975,7 @@ game.Players.LocalPlayer.CharacterAdded:Connect(LPH_NO_VIRTUALIZE(function(Chara
         end
     end)
 end))
--- // uh oh the opps are here
+
 LPH_NO_VIRTUALIZE(function()
     game:GetService("RunService").RenderStepped:Connect(function()
         if Evolution["Global"]["Unlock Outside FOV"] and CamlockTarget and CamlockTarget.Character and CamlockTarget.Character:FindFirstChild(closestcamlockpart) then
@@ -2588,23 +2560,23 @@ if Evolution["Options"]["Internal"].Enabled then
             ['UI Settings'] = Window:AddTab('Options'),
         }
         
-        -- // UI Variables
+        
         local HitpartTable = {"Head", "UpperTorso", "HumanoidRootPart", "LowerTorso", "LeftHand", "RightHand", "LeftLowerArm", "RightLowerArm", "LeftUpperArm", "RightUpperArm", "LeftFoot", "LeftLowerLeg",  "LeftUpperLeg", "RightLowerLeg", "RightFoot",  "RightUpperLeg"}
         local EasingStyles = {"Linear","Sine","Back","Quad","Quart","Quint","Bounce","Elastic","Exponential","Circular","Cubic",}
         local AutoPredVersions = {"Default","V2","old","Custom"}
         local NotificationTypes = {"xaxa","Roblox","Akali"}
-        -- // UI Functions
+        
         
         local function KeyCodeToString(keycode)
             return game:GetService("UserInputService"):GetStringForKeyCode(keycode) 
         end
         
         
-        -- // Aiming Tab
+       
         
         local Aiming = Tabs.Main:AddLeftTabbox('Aiming')
         
-        -- // Silent Aim Tab Box
+        
         local SilentAimTab = Aiming:AddTab('Silent Aim')
         
         SilentAimTab:AddToggle('SilentAim/Enabled', {
@@ -2652,14 +2624,14 @@ if Evolution["Options"]["Internal"].Enabled then
         
         SilentAimTab:AddInput('SilentAim/Prediction', {
             Default = Evolution["Silent Aim"].Prediction,
-            Numeric = true, -- true / false, only allows numbers
-            Finished = true, -- true / false, only calls callback when you press enter
+            Numeric = true, 
+            Finished = true,
         
             Text = 'Prediction',
-            Tooltip = 'Prediction value.', -- Information shown when you hover over the textbox
+            Tooltip = 'Prediction value.', 
         
-            Placeholder = '0.133', -- placeholder text when the box is empty
-            -- MaxLength is also an option which is the max length of the text
+            Placeholder = '0.133', 
+           
         
             Callback = function(Value)
                 Evolution["Silent Aim"].Prediction = tonumber(Value)
@@ -2669,11 +2641,11 @@ if Evolution["Options"]["Internal"].Enabled then
         
         SilentAimTab:AddDropdown('SilentAim/Mode', {
             Values = { 'FOV', 'Target' },
-            Default = Evolution["Silent Aim"]["Mode"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Silent Aim"]["Mode"],
+            Multi = false,
         
             Text = 'Mode',
-            Tooltip = 'Select a targeting mode.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a targeting mode.', 
         
             Callback = function(Value)
                 Evolution["Silent Aim"]["Mode"] = Value
@@ -2682,11 +2654,10 @@ if Evolution["Options"]["Internal"].Enabled then
         
         SilentAimTab:AddDropdown('SilentAim/TargetPart', {
             Values = HitpartTable,
-            Default = Evolution["Silent Aim"]["Target Part"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
-        
+            Default = Evolution["Silent Aim"]["Target Part"],
+            Multi = false, 
             Text = 'Target Part',
-            Tooltip = 'Select a target part.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a target part.', 
         
             Callback = function(Value)
                 Evolution["Silent Aim"]["Target Part"] = Value
@@ -2755,9 +2726,9 @@ if Evolution["Options"]["Internal"].Enabled then
                 Evolution["FOV"]["Silent Aim"].Visible = Value
             end
         }):AddColorPicker('SilentFOVColor', {
-            Default = Evolution["FOV"]["Silent Aim"].Color, -- Bright green
-            Title = 'Circle Color', -- Optional. Allows you to have a custom color picker title (when you open it)
-            Transparency = nil, -- Optional. Enables transparency changing for this color picker (leave as nil to disable)
+            Default = Evolution["FOV"]["Silent Aim"].Color, 
+            Title = 'Circle Color',
+            Transparency = nil,
         
             Callback = function(Value)
                 Evolution["FOV"]["Silent Aim"].Color = Value
@@ -2818,10 +2789,10 @@ if Evolution["Options"]["Internal"].Enabled then
         
         
         SilentAimFOV:SetupDependencies({
-            { Toggles["SilentAim/FOV/Visible"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["SilentAim/FOV/Visible"], true } 
         });
         
-        -- // Cam Lock Tab Box
+       
         local CamLockTab = Aiming:AddTab('Cam Lock')
         
         CamLockTab:AddToggle('CamLock/Enabled', {
@@ -2855,14 +2826,14 @@ if Evolution["Options"]["Internal"].Enabled then
         
         CamLockTab:AddInput('CamLock/Prediction', {
             Default = Evolution["Cam Lock"].Prediction,
-            Numeric = true, -- true / false, only allows numbers
-            Finished = true, -- true / false, only calls callback when you press enter
+            Numeric = true, 
+            Finished = true, 
         
             Text = 'Prediction',
-            Tooltip = 'Prediction value.', -- Information shown when you hover over the textbox
+            Tooltip = 'Prediction value.', 
         
-            Placeholder = '0.133', -- placeholder text when the box is empty
-            -- MaxLength is also an option which is the max length of the text
+            Placeholder = '0.133',
+            
         
             Callback = function(Value)
                 Evolution["Cam Lock"].Prediction = tonumber(Value)
@@ -2872,11 +2843,11 @@ if Evolution["Options"]["Internal"].Enabled then
         
         CamLockTab:AddDropdown('CamLock/Mode', {
             Values = { 'FOV', 'Target_toggle', 'Target_hold'},
-            Default = Evolution["Cam Lock"]["Mode"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Cam Lock"]["Mode"], 
+            Multi = false, 
         
             Text = 'Mode',
-            Tooltip = 'Select a targeting mode.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a targeting mode.', 
         
             Callback = function(Value)
                 Evolution["Cam Lock"]["Mode"] = Value
@@ -2885,11 +2856,11 @@ if Evolution["Options"]["Internal"].Enabled then
         
         CamLockTab:AddDropdown('CamLock/EasingStyle', {
             Values = EasingStyles,
-            Default = Evolution["Cam Lock"]["Easing Style"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Cam Lock"]["Easing Style"], 
+            Multi = false,
         
             Text = 'Easing Style',
-            Tooltip = 'Select a easing style.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a easing style.', 
         
             Callback = function(Value)
                 Evolution["Cam Lock"]["Easing Style"] = Value
@@ -2898,11 +2869,11 @@ if Evolution["Options"]["Internal"].Enabled then
         
         CamLockTab:AddDropdown('CamLock/TargetPart', {
             Values = HitpartTable,
-            Default = Evolution["Cam Lock"]["Target Part"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Cam Lock"]["Target Part"], 
+            Multi = false, 
         
             Text = 'Target Part',
-            Tooltip = 'Select a target part.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a target part.', 
         
             Callback = function(Value)
                 Evolution["Cam Lock"]["Target Part"] = Value
@@ -2987,7 +2958,7 @@ if Evolution["Options"]["Internal"].Enabled then
         })
         
         SmootnessValue:SetupDependencies({
-            { Toggles["CamLock/Smooth"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["CamLock/Smooth"], true } 
         });
         
         CamLockTab:AddDivider()
@@ -3043,7 +3014,7 @@ if Evolution["Options"]["Internal"].Enabled then
         })
         
         ValuesDEP:SetupDependencies({
-            { Toggles["CamLock/Shake"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["CamLock/Shake"], true } 
         });
         
         CamLockTab:AddDivider()
@@ -3057,9 +3028,9 @@ if Evolution["Options"]["Internal"].Enabled then
                 Evolution["FOV"]["Cam Lock"].Visible = Value
             end
         }):AddColorPicker('CamlockFOVColor', {
-            Default = Evolution["FOV"]["Cam Lock"].Color, -- Bright green
-            Title = 'Circle Color', -- Optional. Allows you to have a custom color picker title (when you open it)
-            Transparency = nil, -- Optional. Enables transparency changing for this color picker (leave as nil to disable)
+            Default = Evolution["FOV"]["Cam Lock"].Color, 
+            Title = 'Circle Color', 
+            Transparency = nil, 
         
             Callback = function(Value)
                 Evolution["FOV"]["Cam Lock"].Color = Value
@@ -3120,9 +3091,9 @@ if Evolution["Options"]["Internal"].Enabled then
         
         
         CamLockFOV:SetupDependencies({
-            { Toggles["CamLock/FOV/Visible"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["CamLock/FOV/Visible"], true } 
         });
-        -- // Global
+        
         
         local Global = Tabs.Main:AddRightGroupbox('Global')
         
@@ -3139,11 +3110,11 @@ if Evolution["Options"]["Internal"].Enabled then
 
         Depbox:AddDropdown('Global/AutoPrediction/Version', {
             Values = AutoPredVersions,
-            Default = Evolution["Global"]["Auto Prediction"]["Version"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Global"]["Auto Prediction"]["Version"], 
+            Multi = false,
         
             Text = 'Version',
-            Tooltip = 'Select a auto prediction mode', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a auto prediction mode', 
         
             Callback = function(Value)
                 Evolution["Global"]["Auto Prediction"]["Version"] = Value
@@ -3369,7 +3340,7 @@ if Evolution["Options"]["Internal"].Enabled then
             Min = 0,
             Max = 1,
             Rounding = 3,
-            Compact = true, -- If set to true, then it will hide the label
+            Compact = true, 
             Callback = function(Value)
                 Evolution["Global"]["Auto Prediction"]["Custom Settings"].Ping180 = Value
             end
@@ -3394,7 +3365,7 @@ if Evolution["Options"]["Internal"].Enabled then
             Min = 0,
             Max = 1,
             Rounding = 3,
-            Compact = true, -- If set to true, then it will hide the label
+            Compact = true, 
             Callback = function(Value)
                 Evolution["Global"]["Auto Prediction"]["Custom Settings"].Ping200 = Value
             end
@@ -3405,13 +3376,12 @@ if Evolution["Options"]["Internal"].Enabled then
         
         
         CustomValues:SetupDependencies({
-            { Toggles["Global/AutoPrediction/SetupCustomPrediction"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Global/AutoPrediction/SetupCustomPrediction"], true } 
         });
         
 
         Depbox:SetupDependencies({
-            { Toggles["Global/AutoPrediction"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
-        });
+            { Toggles["Global/AutoPrediction"], true }
     
         
         Global:AddToggle('Global/AntiGroundShots', {
@@ -3450,7 +3420,7 @@ if Evolution["Options"]["Internal"].Enabled then
                 Evolution["Global"]["Unlock Behind Wall"] = Value
             end
         })
-        -- // Checks
+        
         
         local Checks = Tabs.Main:AddRightGroupbox('Checks')
         
@@ -3469,7 +3439,7 @@ if Evolution["Options"]["Internal"].Enabled then
             SpecialType = 'Player',
             Multi = true,
             Text = 'Whitelisted Players',
-            Tooltip = 'Select Targets', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select Targets', 
             Callback = function(Value)
                 Evolution["Checks"]["Whitelist"].Usernames = Value
             end
@@ -3478,7 +3448,7 @@ if Evolution["Options"]["Internal"].Enabled then
         Whitelist:AddDivider()
         
         Whitelist:SetupDependencies({
-            { Toggles["Checks/Whitelist"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Checks/Whitelist"], true } 
         });
         
         Checks:AddToggle('Checks/Blacklist', {
@@ -3497,7 +3467,7 @@ if Evolution["Options"]["Internal"].Enabled then
             SpecialType = 'Player',
             Multi = true,
             Text = 'Blacklisted Players',
-            Tooltip = 'Select Targets', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select Targets', 
             Callback = function(Value)
                 Evolution["Checks"]["Blacklist"].Usernames = Value
             end
@@ -3506,7 +3476,7 @@ if Evolution["Options"]["Internal"].Enabled then
         Blacklist:AddDivider()
         
         Blacklist:SetupDependencies({
-            { Toggles["Checks/Blacklist"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Checks/Blacklist"], true }
         });
 
         Checks:AddToggle('Checks/Distance', {
@@ -3536,7 +3506,7 @@ if Evolution["Options"]["Internal"].Enabled then
         Distance:AddDivider()
         
         Distance:SetupDependencies({
-            { Toggles["Checks/Distance"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Checks/Distance"], true } 
         });
         
         
@@ -3598,11 +3568,11 @@ if Evolution["Options"]["Internal"].Enabled then
         
         Resolver:AddDropdown('Resolver/Method', {
             Values = { 'Delta', 'Move Direction' ,'No Prediction', 'Recalculate' },
-            Default = Evolution["Resolver"]["Method"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Resolver"]["Method"], 
+            Multi = false,
         
             Text = 'Method',
-            Tooltip = 'Select a resolving method.', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a resolving method.', 
         
             Callback = function(Value)
                 Evolution["Resolver"]["Method"] = Value
@@ -3638,7 +3608,7 @@ if Evolution["Options"]["Internal"].Enabled then
         ssss:AddDivider()
         
         ssss:SetupDependencies({
-            { Toggles["Airshot/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Airshot/Enabled"], true } 
         });
 
 
@@ -3670,7 +3640,7 @@ if Evolution["Options"]["Internal"].Enabled then
         SMoothing:AddDivider()
         
         SMoothing:SetupDependencies({
-            { Toggles["Airshot/CamlockSmoothness"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Airshot/CamlockSmoothness"], true } 
         });
 
         local Visuals = Tabs.Main:AddLeftGroupbox('Visuals')
@@ -3702,11 +3672,11 @@ if Evolution["Options"]["Internal"].Enabled then
             
         HitSound:AddDropdown('HitSound/Sound', {
             Values = hitSoundsNames,
-            Default = Evolution["Hit Sound"]["Hit Sound"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution["Hit Sound"]["Hit Sound"], 
+            Multi = false, 
         
             Text = 'Sound',
-            Tooltip = 'Select a sound to play', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a sound to play', 
         
             Callback = function(Value)
                 Evolution["Hit Sound"]["Hit Sound"] = Value
@@ -3716,7 +3686,7 @@ if Evolution["Options"]["Internal"].Enabled then
         HitSound:AddDivider()
         
         HitSound:SetupDependencies({
-            { Toggles["HitSound/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["HitSound/Enabled"], true } 
         });
         
         Visuals:AddToggle('HitLogs/Enabled', {
@@ -3784,7 +3754,7 @@ if Evolution["Options"]["Internal"].Enabled then
         MacroSets:AddDivider()
         
         MacroSets:SetupDependencies({
-            { Toggles["Macro/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Macro/Enabled"], true } 
         });
 
         Misc:AddToggle('MemorySpoofer/Enabled', {
@@ -3828,7 +3798,7 @@ if Evolution["Options"]["Internal"].Enabled then
         SpooferSets:AddDivider()
         
         SpooferSets:SetupDependencies({
-            { Toggles["MemorySpoofer/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["MemorySpoofer/Enabled"], true } 
         });
 
         Misc:AddToggle('FakeSpike/Enabled', {
@@ -3869,7 +3839,7 @@ if Evolution["Options"]["Internal"].Enabled then
         Spike:AddDivider()
         
         Spike:SetupDependencies({
-            { Toggles["FakeSpike/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["FakeSpike/Enabled"], true }
         });
 
         Misc:AddToggle('Panic/Enabled', {
@@ -3939,7 +3909,7 @@ if Evolution["Options"]["Internal"].Enabled then
         PanicMode:AddDivider()
         
         PanicMode:SetupDependencies({
-            { Toggles["Panic/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["Panic/Enabled"], true }
         });
 
         Misc:AddToggle('GunSorting/Enabled', {
@@ -3977,7 +3947,7 @@ if Evolution["Options"]["Internal"].Enabled then
         Sort:AddDivider()
         
         Sort:SetupDependencies({
-            { Toggles["GunSorting/Enabled"], true } -- We can also pass `false` if we only want our features to show when the toggle is off!
+            { Toggles["GunSorting/Enabled"], true } 
         });
 
         local ESP = Tabs.Extra:AddRightGroupbox('ESP')
@@ -4142,11 +4112,11 @@ if Evolution["Options"]["Internal"].Enabled then
 
         MenuGroup2:AddDropdown('notification_mode', {
             Values = NotificationTypes,
-            Default = Evolution.Options["Notifcation Type"], -- number index of the value / string
-            Multi = false, -- true / false, allows multiple choices to be selected
+            Default = Evolution.Options["Notifcation Type"], 
+            Multi = false, 
         
             Text = 'Type',
-            Tooltip = 'Select a notification type', -- Information shown when you hover over the dropdown
+            Tooltip = 'Select a notification type',
         
             Callback = function(Value)
                 Evolution.Options["Notifcation Type"] = Value
